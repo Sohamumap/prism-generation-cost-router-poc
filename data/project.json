@@ -1,0 +1,6 @@
+[{"shot": "storyboard frames", "kind": "image", "count": 12, "min_quality": 2},
+ {"shot": "previz full cut", "kind": "video", "seconds": 45, "min_quality": 2},
+ {"shot": "opening drone shot", "kind": "video", "seconds": 7, "min_quality": 3, "needs": ["camera_control"], "takes": 3},
+ {"shot": "founder talking 20s", "kind": "video", "seconds": 20, "min_quality": 4, "needs": ["lip_sync"], "takes": 2},
+ {"shot": "hero product close-up", "kind": "video", "seconds": 5, "min_quality": 5, "takes": 4},
+ {"shot": "poster key art", "kind": "image", "count": 4, "min_quality": 4}]

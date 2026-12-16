@@ -1,0 +1,5 @@
+[{"name": "draft-fast", "quality": 2, "kinds": ["video", "image"], "features": [], "credits_per_second": 1, "max_seconds": 10, "min_seconds": 2, "credits_per_image": 0.5},
+ {"name": "standard-v3", "quality": 3, "kinds": ["video"], "features": ["camera_control"], "credits_per_second": 4, "max_seconds": 8, "min_seconds": 4},
+ {"name": "cinema-pro", "quality": 5, "kinds": ["video", "image"], "features": ["camera_control", "lip_sync"], "credits_per_second": 12, "max_seconds": 6, "min_seconds": 3, "credits_per_image": 6},
+ {"name": "talking-head", "quality": 4, "kinds": ["video"], "features": ["lip_sync"], "credits_per_second": 5, "max_seconds": 30, "min_seconds": 5},
+ {"name": "still-hd", "quality": 4, "kinds": ["image"], "features": [], "credits_per_image": 2, "credits_per_second": 0, "max_seconds": 1}]
